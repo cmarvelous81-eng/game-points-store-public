@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10110f" />
+    <meta
+      name="description"
+      content="Top up your favorite games with quick, simple digital bundles."
+    />
+    <title>Lootly — Game top-ups, made easy</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23d3ff61'/%3E%3Ctext x='20' y='28' font-size='27' font-family='Arial' font-weight='700' text-anchor='middle' fill='%2315170f'%3EL%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="announcement-dot"></span>
+      Your next game-night upgrade is one click away
+      <span class="announcement-arrow" aria-hidden="true">↗</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Lootly home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        lootly<span class="brand-period">.</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#games">Games</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#help">Help</a>
+      </nav>
+      <button class="cart-button" id="cart-toggle" type="button" aria-label="Open shopping cart">
+        <span class="cart-icon" aria-hidden="true">▱</span>
+        <span class="cart-label">Cart</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="sparkle">✳</span> THE PLAYER'S TOP-UP SPOT</div>
+          <h1>Level up your<br />game <span>time.</span></h1>
+          <p>Game points and top-ups for the worlds you love. Pick your game, choose your pack, get back in.</p>
+          <a class="hero-cta" href="#games">Explore games <span aria-hidden="true">↓</span></a>
+          <div class="hero-proof">
+            <div class="proof-avatars" aria-hidden="true">
+              <span>🎮</span><span>⚡</span><span>🕹️</span>
+            </div>
+            <div><strong>Made for players</strong><small>Simple, secure and straight to the point</small></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="A glowing game controller illustration" role="img">
+          <div class="art-glow"></div>
+          <div class="art-ring ring-one"></div>
+          <div class="art-ring ring-two"></div>
+          <div class="art-star star-one">✦</div>
+          <div class="art-star star-two">✳</div>
+          <div class="art-chip chip-one">+ XP</div>
+          <div class="art-chip chip-two">READY?</div>
+          <div class="controller">
+            <span class="controller-cross">✣</span>
+            <span class="controller-stick"></span>
+            <span class="controller-buttons">●<br />●</span>
+            <span class="controller-center"></span>
+          </div>
+          <div class="hero-art-caption"><span></span> YOUR NEXT SESSION STARTS HERE</div>
+        </div>
+        <div class="hero-index"><span>01</span> / 03</div>
+      </section>
+
+      <section class="shop-section" id="games">
+        <div class="section-topline">
+          <span class="section-kicker">THE DROP ZONE</span>
+          <span class="section-note"><span class="online-dot"></span> Fresh picks for your next session</span>
+        </div>
+        <div class="shop-heading">
+          <div>
+            <h2>Choose your <span>world.</span></h2>
+            <p>Good games. Good bundles. No wandering around.</p>
+          </div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="game-search" type="search" placeholder="Find your game..." aria-label="Find your game" />
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <div class="game-grid" id="game-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No games found. Try a different search.</p>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="how-intro">
+          <span class="section-kicker">NO SIDE QUESTS</span>
+          <h2>Three steps.<br /><span>Back to playing.</span></h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="step-number">01</span>
+            <span class="step-icon">⌕</span>
+            <h3>Pick your game</h3>
+            <p>Find your favorite world in the lineup.</p>
+          </article>
+          <article class="step">
+            <span class="step-number">02</span>
+            <span class="step-icon">▤</span>
+            <h3>Choose a bundle</h3>
+            <p>Pick the points or pack that suits you.</p>
+          </article>
+          <article class="step">
+            <span class="step-number">03</span>
+            <span class="step-icon">↗</span>
+            <h3>You're all set</h3>
+            <p>Checkout flow can be connected when you're ready.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="help">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">L</span> lootly<span class="brand-period">.</span></a>
+      <span>Built for your next great session.</span>
+      <a class="footer-help" href="mailto:hello@lootly.example">Need a hand? <span>Get in touch ↗</span></a>
+      <small>© 2025 Lootly. Fan-made storefront concept; not affiliated with game publishers.</small>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="drawer-header">
+        <div><span class="section-kicker">YOUR LOADOUT</span><h2>Cart <span id="drawer-count">(0)</span></h2></div>
+        <button class="icon-button" id="cart-close" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty"><span>▱</span><strong>Your cart is waiting.</strong><p>Pick a game and add a bundle to get started.</p><button id="empty-shop" type="button">Browse games</button></div>
+      <div class="cart-footer" id="cart-footer" hidden>
+        <div class="subtotal"><span>Subtotal</span><strong id="cart-total">$0.00</strong></div>
+        <p>Prices shown in USD. Checkout is a demo and no payment will be taken.</p>
+        <button class="checkout-button" id="checkout-button" type="button">Continue to checkout <span>↗</span></button>
+      </div>
+    </aside>
+
+    <dialog class="notice-dialog" id="notice-dialog">
+      <button class="icon-button dialog-close" id="dialog-close" type="button" aria-label="Close">×</button>
+      <span class="dialog-icon">✳</span>
+      <span class="section-kicker">COMING SOON</span>
+      <h2>You're one step<br />ahead of us.</h2>
+      <p>This storefront is a design preview. Payment and delivery are not connected yet.</p>
+      <button class="hero-cta" id="dialog-ok" type="button">Got it</button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
